@@ -1,5 +1,8 @@
 2gether의 wiki🍨
 
+## 2gether 가훈
+**적극, 소통, 협력🫡**
+
 ## 팀원
 
 |                                  [준기](https://github.com/wnsrl7250)👑                                   |                                    [영민](https://github.com/joeyoungmin)                                     |                                   [수정](https://github.com/peachily)                                    |                                   [혜미](https://github.com/bohyemian)                                   |
