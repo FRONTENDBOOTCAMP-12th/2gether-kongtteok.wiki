@@ -1,6 +1,6 @@
-2gether의 wiki🍨
+# 2gether의 wiki🍨
 
-## 2gether 가훈
+### 2gether 가훈
 **적극, 소통, 협력🫡**
 
 ## 팀원
