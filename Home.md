@@ -25,5 +25,5 @@
 | :-: | :-: | :-: | :-: | :------------------------------------------------------------------------------------------------------------------------------------------------: | :-: | :-: |
 |2|3|[4](https://github.com/FRONTENDBOOTCAMP-12th/2gether-kongtteok/wiki/25.03.04)|[5](https://github.com/FRONTENDBOOTCAMP-12th/2gether-kongtteok/wiki/25.03.05)|[6](https://github.com/FRONTENDBOOTCAMP-12th/2gether-kongtteok/wiki/25.03.06)|[7](https://github.com/FRONTENDBOOTCAMP-12th/2gether-kongtteok/wiki/25.03.07)|8|
 |9|[10](https://github.com/FRONTENDBOOTCAMP-12th/2gether-kongtteok/wiki/25.03.10)|[11](https://github.com/FRONTENDBOOTCAMP-12th/2gether-kongtteok/wiki/25.03.11)|[12](https://github.com/FRONTENDBOOTCAMP-12th/2gether-kongtteok/wiki/25.03.12)|[13](https://github.com/FRONTENDBOOTCAMP-12th/2gether-kongtteok/wiki/25.03.13)|[14](https://github.com/FRONTENDBOOTCAMP-12th/2gether-kongtteok/wiki/25.03.14)|15|
-|16|17|[18](https://github.com/FRONTENDBOOTCAMP-12th/2gether-kongtteok/wiki/25.03.18)|[19](https://github.com/FRONTENDBOOTCAMP-12th/2gether-kongtteok/wiki/25.03.19)|20|21|22|
+|16|17|[18](https://github.com/FRONTENDBOOTCAMP-12th/2gether-kongtteok/wiki/25.03.18)|[19](https://github.com/FRONTENDBOOTCAMP-12th/2gether-kongtteok/wiki/25.03.19)|[20](https://github.com/FRONTENDBOOTCAMP-12th/2gether-kongtteok/wiki/25.03.20)|21|22|
 |23|24|25|26|27|28|29|
