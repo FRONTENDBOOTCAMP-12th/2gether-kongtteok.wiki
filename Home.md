@@ -5,7 +5,7 @@
 
 ## 팀원
 
-|                                  [준기](https://github.com/wnsrl7250)👑                                   |                                    [영민](https://github.com/joeyoungmin)                                     |                                   [수정](https://github.com/peachily)                                    |                                   [혜미](https://github.com/bohyemian)                                   |
+|                                  [준기](https://github.com/wnsrl7250)👑                                   |                                   [수정](https://github.com/peachily)                                    |                                   [혜미](https://github.com/bohyemian)                                   |
 | :-------------------------------------------------------------------------------------------------------: | :------------------------------------------------------------------------------------------------------: | :-------------------------------------------------------------------------------------------------------: | :------------------------------------------------------------------------------------------------------: |
 | ESFP |INFP|INFP|ISTJ|
 | <img src="https://avatars.githubusercontent.com/u/103577262?v=4" height="100" style="border-radius:50%;"> | <img src="https://avatars.githubusercontent.com/u/100889933?v=4" height="100" style="border-radius:50%;opacity:0.3"> | <img src="https://avatars.githubusercontent.com/u/182451123?v=4" height="100" style="border-radius:50%;"> | <img src="https://avatars.githubusercontent.com/u/31885579?v=4" height="100" style="border-radius:50%;"> |
